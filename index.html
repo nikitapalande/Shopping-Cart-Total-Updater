@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart Total Updater</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cart-box">
+        <h2>Shopping Cart</h2>
+
+        <div class="item-row">
+            <span>Item 1 (₹100)</span>
+            <input type="number" id="inputOne" value="1" min="0">
+        </div>
+
+        <div class="item-row">
+            <span>Item 2 (₹150)</span>
+            <input type="number" id="inputTwo" value="1" min="0">
+        </div>
+
+        <div class="item-row">
+            <span>Coupon (SAVE10 = 10% OFF):</span>
+            <input type="text" id="coupon" placeholder="Enter Coupon">
+        </div>
+
+        <hr>
+
+        <p style="margin-top: 10px;"><strong>Subtotal:</strong>₹<span id="subTotal">0</span></p>
+        <p><strong>Tax (10%):</strong>₹<span id="tax">0</span></p>
+        <p><strong>Discount:</strong>₹<span id="discount">0</span></p>
+        <p><strong>Shipping:</strong>₹<span id="shipping">50</span></p>
+
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <p id="status" class="status"></p>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
